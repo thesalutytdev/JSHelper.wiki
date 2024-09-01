@@ -26,7 +26,7 @@ Then run script:<br>
 `scriptInstance.runScript("script_name.js");`<br><br>
 
 # JSON<br>
-ClassSaver and Serializer uses Gson(Google Library) but JSON uses inluded in java libraries.<br>
+[Class Saver](https://github.com/thesalutytdev/JSHelper/wiki/Using#class-saver) and [Serializer](https://github.com/thesalutytdev/JSHelper/wiki/Using#serializer) uses Gson(Google Library) but [JSON](https://github.com/thesalutytdev/JSHelper/wiki/Using#json-1) uses inluded in java libraries.<br>
 ## Class Saver<br>
 `restore(String json, Class<?> clazz)` - Restores class from JSON string.<br><br>
 `save(Class<?> clazz)` - Returns JSON string with class in it.<br><br>
