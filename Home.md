@@ -1,5 +1,5 @@
 # About<br>
-JSHelper is library, what helps you with implementing JavaScript Scripts into your java project.<br>
+JSHelper is library, what helps you with implementing JavaScript into your Java project.<br>
 <br>
 # Implementing<br>
 1. Download latest release.
